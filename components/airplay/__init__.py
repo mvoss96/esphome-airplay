@@ -36,7 +36,7 @@ CONF_REMOTE_COVER_SIZE = "remote_cover_size"
 
 # The AirPlay protocol is handled by the airplay-cpp library
 AIRPLAY_CPP_REPO = "https://github.com/mvoss96/airplay-cpp.git"
-AIRPLAY_CPP_VERSION = "ecc7e0dfb038d1cec2a907e2362989b8de8866e4"
+AIRPLAY_CPP_VERSION = "6a3505d5bb709b4e4d544ad239f19e82eaf6ddfc"
 
 # Room for a burst of audio packets between two reads of a UDP socket
 UDP_RECEIVE_QUEUE_SIZE = 32
